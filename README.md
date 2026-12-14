@@ -30,6 +30,17 @@ for a future binary Pass/Fail prediction model.
 - `screenshots/`: Generated graph images.
 - `SUBMISSION_NOTES.md`: Brief explanations and interpretation evidence.
 
+## Data Dictionary
+
+- `Student_ID`: Unique student identifier.
+- `Student_Name`: Student display name.
+- `Attendance`: Attendance percentage.
+- `Study_Hours`: Daily study hours.
+- `Assignment_Marks`: Assignment score.
+- `Quiz_Marks`: Quiz score.
+- `Final_Marks`: Final examination score.
+- `Pass`: Binary target, 1 for marks of 60 or above and 0 otherwise.
+
 ## Run Instructions
 
 1. Install Python and the required libraries:
