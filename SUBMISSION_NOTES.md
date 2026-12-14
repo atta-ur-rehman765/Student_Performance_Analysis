@@ -2,10 +2,12 @@
 
 ## Student Information
 
-- Student Name: ____________________________________________
-- Roll Number: ____________________________________________
-- Section: ____________________________________________
-- Submission Date: ____________________________________________
+- Student Name: Atta Ur Rehman
+- Roll Number: 16220
+- Section: I
+- Program: BS Artificial Intelligence
+- Semester: 5th
+- Submission Date: 14 December 2026
 - GitHub Repository URL: https://github.com/atta-ur-rehman765/Student_Performance_Analysis
 
 ## Part 1: Dataset and Basic Analysis
