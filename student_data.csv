@@ -1,0 +1,21 @@
+Student_ID,Student_Name,Attendance,Study_Hours,Assignment_Marks,Quiz_Marks,Final_Marks,Pass
+S001,Ali Khan,92,5.5,88,85,86,1
+S002,Hina Shah,68,3.0,52,55,54,0
+S003,Usman Malik,85,4.5,75,78,76,1
+S004,Sara Ahmed,74,3.5,58,62,60,1
+S005,Bilal Iqbal,95,6.0,92,94,95,1
+S006,Ayesha Noor,78,4.0,65,68,67,1
+S007,Hamza Tariq,88,5.0,84,80,82,1
+S008,Zara Raza,65,2.5,48,50,49,0
+S009,Fahad Ali,82,4.5,72,74,73,1
+S010,Maham Saleem,91,5.5,90,89,91,1
+S011,Ahmed Butt,70,3.0,55,58,57,0
+S012,Laiba Hassan,89,5.0,79,82,80,1
+S013,Danish Javed,76,4.0,68,70,69,1
+S014,Noor Fatima,97,6.5,94,96,97,1
+S015,Saad Mir,73,3.5,61,64,63,1
+S016,Iqra Zahid,84,4.5,76,73,75,1
+S017,Rayyan Aslam,62,2.0,45,48,46,0
+S018,Maryam Khan,93,6.0,89,91,93,1
+S019,Omar Farooq,79,4.0,70,67,71,1
+S020,Eman Qureshi,86,5.0,81,79,84,1
