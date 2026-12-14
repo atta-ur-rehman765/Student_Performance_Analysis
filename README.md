@@ -57,7 +57,6 @@ for a future binary Pass/Fail prediction model.
 
 ## GitHub Submission
 
-Initialize, commit, and push this repository using Git. Replace the placeholder URL
-below after creating the GitHub repository:
+GitHub repository:
 
-`https://github.com/<username>/Student_Performance_Analysis`
+<https://github.com/atta-ur-rehman765/Student_Performance_Analysis>

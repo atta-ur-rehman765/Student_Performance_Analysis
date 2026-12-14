@@ -6,7 +6,7 @@
 - Roll Number: ____________________________________________
 - Section: ____________________________________________
 - Submission Date: ____________________________________________
-- GitHub Repository URL: ____________________________________________
+- GitHub Repository URL: https://github.com/atta-ur-rehman765/Student_Performance_Analysis
 
 ## Part 1: Dataset and Basic Analysis
 
